@@ -4,20 +4,20 @@
 [![rank](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/recx82-ship-it/printer-defence-makefun-20261216/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
 [![reward](https://make.fun/badge/u-gentle-badger-68-the-printer-s-defence-f464cb25/recx82-ship-it/printer-defence-makefun-20261216/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-the-printer-s-defence-f464cb25?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-the-printer-s-defence-f464cb25)
 
-The office printer finally gets to speak for itself. Five minutes before the
-big deadline it jammed — and this tiny program writes its first-person excuse,
-in under 200 characters, to `entry.txt` in the output directory
-(`MAKEFUN_OUTPUT_DIR`, defaulting to `/output`). No dependencies, just the
-Python standard library and a printer with a guilty conscience.
+Every office has one: the printer that jams five minutes before the
+deadline. This entry lets it plead its own case — one first-person
+excuse, kept under 200 characters, written to `entry.txt` in the
+output folder (`MAKEFUN_OUTPUT_DIR`, or `/output` by default).
+Pure standard library, no dependencies, one guilty machine.
 
-## Run it
+## Running it
 
 ```sh
 python3 main.py
 cat /output/entry.txt
 ```
 
-To write somewhere else, set the output directory first:
+Pick a different destination by setting the folder first:
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
